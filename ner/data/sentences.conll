@@ -1,0 +1,435 @@
+Barack	B-PER
+Obama	I-PER
+visited	O
+Berlin	B-LOC
+in	O
+2013	O
+.	O
+
+Apple	B-ORG
+Inc	I-ORG
+announced	O
+a	O
+new	O
+product	O
+in	O
+Cupertino	B-LOC
+yesterday	O
+.	O
+
+Marie	B-PER
+Curie	I-PER
+was	O
+born	O
+in	O
+Warsaw	B-LOC
+,	O
+Poland	B-LOC
+.	O
+
+Google	B-ORG
+opened	O
+a	O
+new	O
+office	O
+in	O
+Toronto	B-LOC
+last	O
+month	O
+.	O
+
+Elon	B-PER
+Musk	I-PER
+runs	O
+SpaceX	B-ORG
+and	O
+Tesla	B-ORG
+.	O
+
+The	O
+United	B-LOC
+States	I-LOC
+will	O
+host	O
+the	O
+event	O
+in	O
+Chicago	B-LOC
+.	O
+
+Microsoft	B-ORG
+hired	O
+Sarah	B-PER
+Chen	I-PER
+as	O
+chief	O
+engineer	O
+.	O
+
+Angela	B-PER
+Merkel	I-PER
+met	O
+Emmanuel	B-PER
+Macron	I-PER
+in	O
+Paris	B-LOC
+.	O
+
+Amazon	B-ORG
+opened	O
+warehouses	O
+in	O
+Seattle	B-LOC
+and	O
+Phoenix	B-LOC
+.	O
+
+Sundar	B-PER
+Pichai	I-PER
+spoke	O
+at	O
+Stanford	B-ORG
+University	I-ORG
+yesterday	O
+.	O
+
+Mount	B-LOC
+Everest	I-LOC
+is	O
+in	O
+Nepal	B-LOC
+.	O
+
+OpenAI	B-ORG
+released	O
+a	O
+new	O
+model	O
+last	O
+week	O
+.	O
+
+Lionel	B-PER
+Messi	I-PER
+signed	O
+with	O
+Inter	B-ORG
+Miami	I-ORG
+.	O
+
+The	O
+Eiffel	B-LOC
+Tower	I-LOC
+is	O
+in	O
+Paris	B-LOC
+.	O
+
+Bill	B-PER
+Gates	I-PER
+co-founded	O
+Microsoft	B-ORG
+in	O
+1975	O
+.	O
+
+Tokyo	B-LOC
+hosted	O
+the	O
+Olympics	O
+in	O
+2021	O
+.	O
+
+NASA	B-ORG
+sent	O
+a	O
+rover	O
+to	O
+Mars	B-LOC
+.	O
+
+Sergey	B-PER
+Brin	I-PER
+attended	O
+the	O
+conference	O
+in	O
+San	B-LOC
+Francisco	I-LOC
+.	O
+
+The	O
+Mona	B-LOC
+Lisa	I-LOC
+hangs	O
+in	O
+the	O
+Louvre	B-LOC
+.	O
+
+Cristiano	B-PER
+Ronaldo	I-PER
+played	O
+for	O
+Real	B-ORG
+Madrid	I-ORG
+.	O
+
+Jeff	B-PER
+Bezos	I-PER
+launched	O
+Blue	B-ORG
+Origin	I-ORG
+.	O
+
+The	O
+Taj	B-LOC
+Mahal	I-LOC
+is	O
+in	O
+Agra	B-LOC
+.	O
+
+Toyota	B-ORG
+opened	O
+a	O
+factory	O
+near	O
+Mexico	B-LOC
+City	I-LOC
+.	O
+
+Stephen	B-PER
+Hawking	I-PER
+worked	O
+at	O
+Cambridge	B-ORG
+University	I-ORG
+.	O
+
+The	O
+Amazon	B-LOC
+rainforest	O
+spans	O
+Brazil	B-LOC
+and	O
+Peru	B-LOC
+.	O
+
+Steve	B-PER
+Jobs	I-PER
+co-founded	O
+Apple	B-ORG
+in	O
+Cupertino	B-LOC
+.	O
+
+The	O
+British	B-LOC
+Museum	I-LOC
+is	O
+in	O
+London	B-LOC
+.	O
+
+Tim	B-PER
+Cook	I-PER
+became	O
+CEO	O
+of	O
+Apple	B-ORG
+.	O
+
+The	O
+Great	B-LOC
+Wall	I-LOC
+of	I-LOC
+China	I-LOC
+is	O
+ancient	O
+.	O
+
+Vladimir	B-PER
+Putin	I-PER
+spoke	O
+in	O
+Moscow	B-LOC
+.	O
+
+The	O
+Pacific	B-LOC
+Ocean	I-LOC
+borders	O
+California	B-LOC
+.	O
+
+Nike	B-ORG
+sponsors	O
+many	O
+athletes	O
+worldwide	O
+.	O
+
+Boris	B-PER
+Johnson	I-PER
+served	O
+as	O
+prime	O
+minister	O
+of	O
+the	O
+United	B-LOC
+Kingdom	I-LOC
+.	O
+
+The	O
+Sahara	B-LOC
+Desert	I-LOC
+covers	O
+much	O
+of	O
+North	B-LOC
+Africa	I-LOC
+.	O
+
+Walt	B-PER
+Disney	I-PER
+founded	O
+The	O
+Walt	B-ORG
+Disney	I-ORG
+Company	I-ORG
+.	O
+
+The	O
+Statue	B-LOC
+of	I-LOC
+Liberty	I-LOC
+welcomes	O
+visitors	O
+.	O
+
+Toyota	B-ORG
+and	O
+Honda	B-ORG
+compete	O
+in	O
+Japan	B-LOC
+.	O
+
+The	O
+Vatican	B-LOC
+is	O
+the	O
+home	O
+of	O
+the	O
+pope	O
+.	O
+
+Larry	B-PER
+Page	I-PER
+co-founded	O
+Google	B-ORG
+.	O
+
+Niagara	B-LOC
+Falls	I-LOC
+borders	O
+Canada	B-LOC
+and	O
+the	O
+United	B-LOC
+States	I-LOC
+.	O
+
+Mark	B-PER
+Zuckerberg	I-PER
+created	O
+Facebook	B-ORG
+at	O
+Harvard	B-ORG
+University	I-ORG
+.	O
+
+Madrid	B-LOC
+is	O
+the	O
+capital	O
+of	O
+Spain	B-LOC
+.	O
+
+The	O
+Boeing	B-ORG
+Company	I-ORG
+sells	O
+airplanes	O
+worldwide	O
+.	O
+
+Roger	B-PER
+Federer	I-PER
+won	O
+many	O
+tournaments	O
+in	O
+Wimbledon	B-LOC
+.	O
+
+The	O
+Louvre	B-LOC
+is	O
+near	O
+the	O
+Seine	B-LOC
+.	O
+
+Pepsi	B-ORG
+competes	O
+with	O
+Coca-Cola	B-ORG
+.	O
+
+The	O
+Andes	B-LOC
+mountains	O
+run	O
+through	O
+South	B-LOC
+America	I-LOC
+.	O
+
+Serena	B-PER
+Williams	I-PER
+played	O
+at	O
+the	O
+US	B-LOC
+Open	I-LOC
+.	O
+
+Samsung	B-ORG
+released	O
+a	O
+new	O
+phone	O
+in	O
+Seoul	B-LOC
+.	O
+
+The	O
+Pyramids	B-LOC
+of	I-LOC
+Giza	I-LOC
+attract	O
+tourists	O
+.	O
+
+Joe	B-PER
+Biden	I-PER
+visited	O
+Kyiv	B-LOC
+recently	O
+.	O
